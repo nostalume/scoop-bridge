@@ -17,8 +17,7 @@ package hosts is slow or unreliable. The compatible local bucket alias remains
 ## Features
 
 - Aggregates `main`, `extras`, `versions`, `nirsoft`, `sysinternals`, `php`,
-  `nerd-fonts`, `nonportable`, `java`, `games`, `charmbracelet`, `winspec`,
-  `spx`, and `shed`.
+  `nerd-fonts`, `nonportable`, `java`, `games`, `charmbracelet` etc.
 - Refreshes generated manifests every four hours.
 - Builds in a staging directory and publishes only validated JSON manifests.
 - Keeps an existing bucket checkout and updates its remote in place.

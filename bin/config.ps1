@@ -16,7 +16,8 @@
         "nostalume/winspec",
         "nostalume/spx",
         "nostalume/shed",
-        "nostalume/tuckin"
+        "nostalume/tuckin",
+        "nostalume/mountweave-cli"
     )
 
     proxies      = @{

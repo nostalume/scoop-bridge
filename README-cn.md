@@ -14,8 +14,7 @@ ScoopBridge 聚合常用 Scoop 软件源，并将指定下载地址改写为镜�
 ## 特性
 
 - 聚合 `main`、`extras`、`versions`、`nirsoft`、`sysinternals`、`php`、
-  `nerd-fonts`、`nonportable`、`java`、`games`、`charmbracelet`、`winspec`、
-  `spx` 和 `shed`。
+  `nerd-fonts`、`nonportable`、`java`、`games`、`charmbracelet`等。
 - 每四小时刷新生成的清单。
 - 先在暂存目录生成并校验 JSON，全部成功后才发布。
 - 已存在的软件源不会被删除，而是在原位置更新远端地址。

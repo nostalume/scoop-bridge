@@ -1,6 +1,7 @@
 name: Mirror to Codeberg
 
 on:
+<<<<<<< Updated upstream
     push:
         branches:
             - "main"
@@ -21,6 +22,13 @@ permissions:
 concurrency:
     group: mirror-codeberg
     cancel-in-progress: false
+=======
+  push:
+    branches:
+      - "master"
+  schedule:
+      - cron: "0 */4 * * *"
+>>>>>>> Stashed changes
 
 jobs:
     mirror:
