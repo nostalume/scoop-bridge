@@ -1,16 +1,16 @@
 {
-    "version": "1.10.1",
+    "version": "1.11.2",
     "description": "Coding Agent Harness.",
     "homepage": "https://jcode.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/1jehuang/jcode/releases/download/v1.10.1/jcode-windows-x86_64.tar.gz",
-            "hash": "71305bf16bb28e27d137749cdb36fc9d26e0891a06700333a6f8180a934d9202"
+            "url": "https://gh-proxy.org/https://github.com/1jehuang/jcode/releases/download/v1.11.2/jcode-windows-x86_64.tar.gz",
+            "hash": "1acb15f2af83d04d06f96c0084153493bc0f74e8c707ff9e722702c555a7835c"
         },
         "arm64": {
-            "url": "https://gh-proxy.org/https://github.com/1jehuang/jcode/releases/download/v1.10.1/jcode-windows-aarch64.tar.gz",
-            "hash": "d98a8826b9823c24f092053985003bb440a3b5918e548a158962039343f71105"
+            "url": "https://gh-proxy.org/https://github.com/1jehuang/jcode/releases/download/v1.11.2/jcode-windows-aarch64.tar.gz",
+            "hash": "4b4dbd6216e5fbbdc1927fca3b33ac936a3fbc6356e0a2e14195d173bd4dd04e"
         }
     },
     "pre_install": "Get-ChildItem -Path \"$dir\\jcode-windows-*.exe\" | Select-Object -First 1 | Rename-Item -NewName 'jcode.exe'",
